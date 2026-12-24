@@ -16,7 +16,7 @@
     <PackageReference Include="DotNetty.Transport" Version="0.6.0" />
     <PackageReference Include="NLog" Version="4.6.7" />
     <PackageReference Include="Snappy.Standard" Version="0.2.0" />
-    <PackageReference Include="YamlDotNet" Version="8.0.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <ItemGroup>
